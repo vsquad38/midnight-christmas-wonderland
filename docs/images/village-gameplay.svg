@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <defs>
+    <linearGradient id="nightBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#02040d"/>
+      <stop offset="58%" stop-color="#071129"/>
+      <stop offset="100%" stop-color="#112244"/>
+    </linearGradient>
+    <radialGradient id="lampHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe699" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ffaa33" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff9900" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iceGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ce4ff" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#1b7ca8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0a2540" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="620" fill="url(#nightBg)"/>
+  <rect x="0" y="340" width="1200" height="280" fill="#182a4c"/>
+  <ellipse cx="490" cy="465" rx="190" ry="62" fill="url(#iceGlow)"/>
+  <ellipse cx="490" cy="465" rx="145" ry="44" fill="#52c4f7" stroke="#e5f4ff" stroke-width="5" opacity="0.85"/>
+  <g transform="translate(85, 255)">
+    <circle cx="95" cy="75" r="95" fill="url(#lampHalo)" opacity="0.75"/>
+    <rect x="18" y="68" width="154" height="72" rx="4" fill="#5c351a"/>
+    <rect x="6" y="34" width="178" height="26" rx="4" fill="#c9182b"/>
+    <rect x="30" y="34" width="24" height="26" fill="#fff5e4"/>
+    <rect x="78" y="34" width="24" height="26" fill="#fff5e4"/>
+    <rect x="126" y="34" width="24" height="26" fill="#fff5e4"/>
+    <text x="95" y="110" fill="#ffd97d" font-family="Inter, sans-serif" font-size="14" font-weight="800" text-anchor="middle">HOT COCOA</text>
+  </g>
+  <g transform="translate(790, 385)">
+    <circle cx="80" cy="35" r="85" fill="url(#lampHalo)" opacity="0.55"/>
+    <path d="M 10 55 L 150 55 Q 170 55 174 34" fill="none" stroke="#ffd97d" stroke-width="6" stroke-linecap="round"/>
+    <rect x="20" y="10" width="122" height="38" rx="10" fill="#b5172a" stroke="#ffd97d" stroke-width="3"/>
+    <circle cx="52" cy="6" r="20" fill="#8d5b34"/>
+  </g>
+  <g transform="translate(310, 220)">
+    <circle cx="0" cy="10" r="68" fill="url(#lampHalo)"/>
+    <rect x="-4" y="14" width="8" height="140" fill="#1c2230"/>
+    <circle cx="0" cy="10" r="11" fill="#ffeaa3"/>
+  </g>
+  <g transform="translate(730, 225)">
+    <circle cx="0" cy="10" r="68" fill="url(#lampHalo)"/>
+    <rect x="-4" y="14" width="8" height="140" fill="#1c2230"/>
+    <circle cx="0" cy="10" r="11" fill="#ffeaa3"/>
+  </g>
+  <g transform="translate(650, 448)">
+    <circle cx="18" cy="18" r="42" fill="url(#lampHalo)"/>
+    <rect width="36" height="36" rx="4" fill="#e63946"/>
+    <rect x="15" width="6" height="36" fill="#ffd97d"/><rect y="15" width="36" height="6" fill="#ffd97d"/>
+  </g>
+  <g font-family="Inter, -apple-system, sans-serif" font-weight="700" font-size="14">
+    <rect x="20" y="18" width="112" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="76" y="41" fill="#ffd97d" text-anchor="middle">🎁 12 / 20</text>
+    <rect x="142" y="18" width="186" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="235" y="41" fill="#bfe4ff" text-anchor="middle">❄️ Wonderland Village</text>
+    <rect x="820" y="18" width="120" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="880" y="41" fill="#fff8eb" text-anchor="middle">👁️ 1st Person</text>
+    <rect x="950" y="18" width="132" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="1016" y="41" fill="#fff8eb" text-anchor="middle">🎶 Jingle Bells</text>
+    <rect x="1092" y="18" width="40" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="1112" y="41" fill="#fff8eb" text-anchor="middle">🔊</text>
+    <rect x="1140" y="18" width="40" height="36" rx="18" fill="#091026" fill-opacity="0.82" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <text x="1160" y="41" fill="#fff8eb" text-anchor="middle">🌙</text>
+  </g>
+  <g transform="translate(1062, 68)">
+    <rect width="118" height="118" rx="14" fill="#050a1c" fill-opacity="0.86" stroke="#ffd97d" stroke-opacity="0.4"/>
+    <rect x="28" y="14" width="62" height="34" fill="#ffb84d" fill-opacity="0.32" stroke="#ffd97d"/>
+    <ellipse cx="32" cy="88" rx="12" ry="8" fill="#52c4f7" fill-opacity="0.5"/>
+    <circle cx="59" cy="64" r="4" fill="#ff4d6d" stroke="#fff" stroke-width="1.5"/>
+    <circle cx="44" cy="30" r="2.2" fill="#ffd97d"/><circle cx="76" cy="30" r="2.2" fill="#ffd97d"/>
+    <circle cx="88" cy="78" r="2.2" fill="#ffd97d"/><circle cx="32" cy="88" r="2.2" fill="#ffd97d"/>
+  </g>
+  <g transform="translate(96, 520)">
+    <circle r="62" fill="#0b132b" fill-opacity="0.78" stroke="#ffd97d" stroke-width="2.5" stroke-opacity="0.65"/>
+    <circle cx="14" cy="-16" r="25" fill="#c9182b" stroke="#ffd97d" stroke-width="2.5"/>
+    <text x="0" y="82" fill="#ffe8af" font-family="Inter, sans-serif" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="1.2">MOVE</text>
+  </g>
+  <g transform="translate(562, 540)">
+    <circle r="28" fill="#0d1633" fill-opacity="0.88" stroke="#ffd97d" stroke-width="2"/>
+    <text x="0" y="8" font-size="22" text-anchor="middle">🎆</text>
+    <text x="0" y="45" fill="#ffe8af" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Firework</text>
+  </g>
+  <g transform="translate(638, 540)">
+    <circle r="28" fill="#0d1633" fill-opacity="0.88" stroke="#ffd97d" stroke-width="2"/>
+    <text x="0" y="8" font-size="22" text-anchor="middle">✨</text>
+    <text x="0" y="45" fill="#ffe8af" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">Gift Sense</text>
+  </g>
+  <g transform="translate(1104, 520)">
+    <circle r="62" fill="#0b132b" fill-opacity="0.78" stroke="#ffd97d" stroke-width="2.5" stroke-opacity="0.65"/>
+    <circle cx="-12" cy="-6" r="25" fill="#1b7a58" stroke="#ffd97d" stroke-width="2.5"/>
+    <text x="0" y="82" fill="#ffe8af" font-family="Inter, sans-serif" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="1.2">LOOK</text>
+  </g>
+</svg>
